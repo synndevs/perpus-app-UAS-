@@ -48,4 +48,5 @@ dicek hak aksesnya, lalu modul dimuat di antara header dan footer.
 ![Mobile](Pictures/10-mobile.png)
 
 ## Video
-(link YouTube)
+https://youtu.be/H4lI9-v603M?si=CcrtLXlMOjEGhS_V
+
