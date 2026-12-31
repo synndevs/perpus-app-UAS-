@@ -1,7 +1,7 @@
 # Perpustakaan Digital - UAS Pemrograman Web
 Aplikasi CRUD data buku dengan PHP OOP, modular, routing `.htaccess`, MySQL, dan Tailwind CSS (mobile first).
 
-**Nama / NIM / Kelas:** (isi)
+**Fachmi Amrullah / 312510246 / Kelas:** (I251B)
 
 ## Fitur
 - Login, registrasi, logout; role **admin** (CRUD) dan **user** (baca)
@@ -36,16 +36,16 @@ dicek hak aksesnya, lalu modul dimuat di antara header dan footer.
 | user | user@demo.com | user1234 |
 
 ## Screenshot
-![Login](screenshots/01-login.png)
-![Register](screenshots/02-register.png)
-![Daftar admin](screenshots/03-admin.png)
-![Tambah](screenshots/04-tambah.png)
-![Ubah](screenshots/05-ubah.png)
-![Hapus](screenshots/06-hapus.png)
-![Cari dan filter](screenshots/07-cari.png)
-![Pagination](screenshots/08-pagination.png)
-![Role user](screenshots/09-user.png)
-![Mobile](screenshots/10-mobile.png)
+![Login](pictures/01-login.png)
+![Register](Pictures/screenshots02-register.png.png)
+![Daftar admin](Pictures/screenshots03-admin.png.png)
+![Tambah](Pictures/screenshots04-tambah.png.png)
+![Ubah](Pictures/screenshots05-ubah.png.png)
+![Hapus](Pictures/screenshots06-hapus.png.png)
+![Cari dan filter](Pictures/screenshots07-cari.png.png)
+![Pagination](Pictures/screenshots08-pagination.png.png)
+![Role user](Pictures/user.png)
+![Mobile](Pictures/screenshots10-mobile.png.png)
 
 ## Video
 (link YouTube)
