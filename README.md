@@ -37,15 +37,15 @@ dicek hak aksesnya, lalu modul dimuat di antara header dan footer.
 
 ## Screenshot
 ![Login](pictures/01-login.png)
-![Register](Pictures/screenshots02-register.png)
-![Daftar admin](Pictures/screenshots03-admin.png)
-![Tambah](Pictures/screenshots04-tambah.png)
-![Ubah](Pictures/screenshots05-ubah.png)
-![Hapus](Pictures/screenshots06-hapus.png)
-![Cari dan filter](Pictures/screenshots07-cari.png)
-![Pagination](Pictures/screenshots08-pagination.png)
-![Role user](Pictures/user.png)
-![Mobile](Pictures/screenshots10-mobile.png)
+![Register](Pictures/02-register.png)
+![Daftar admin](Pictures/03-admin.png)
+![Tambah](Pictures/04-tambah.png)
+![Ubah](Pictures/05-ubah.png)
+![Hapus](Pictures/06-hapus.png)
+![Cari dan filter](Pictures/07-cari.png)
+![Pagination](Pictures/08-pagination.png)
+![Role user](Pictures/09-user.png)
+![Mobile](Pictures/10-mobile.png)
 
 ## Video
 (link YouTube)
